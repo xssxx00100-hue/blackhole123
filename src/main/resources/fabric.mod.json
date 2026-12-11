@@ -1,0 +1,33 @@
+{
+	"schemaVersion": 1,
+	"id": "blackhole",
+	"version": "${version}",
+	"name": "Black Hole",
+	"description": "Summon TON 618's little brother. A black hole slowly drifts toward you and swallows the world. It pulls you in on your back, but it never hurts you.",
+	"authors": [
+		"You"
+	],
+	"license": "CC0-1.0",
+	"icon": "assets/blackhole/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.blackhole.BlackHoleMod"
+		],
+		"client": [
+			"com.blackhole.client.BlackHoleClient"
+		]
+	},
+	"accessWidener": "blackhole.accesswidener",
+	"mixins": [
+		{
+			"config": "blackhole.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.16.0",
+		"minecraft": "~1.21.1",
+		"java": ">=21"
+	}
+}

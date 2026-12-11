@@ -1,0 +1,8 @@
+{
+	"wither_storm_theme": {
+		"sounds": [
+			{ "name": "blackhole:wither_storm_theme", "stream": true }
+		],
+		"subtitle": "subtitles.blackhole.theme"
+	}
+}
